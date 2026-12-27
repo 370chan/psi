@@ -19,8 +19,8 @@ on:
         type: boolean
       package:
         description: Produce install/package artifacts
-        required: false
-        default: false
+        required: true
+        default: true
         type: boolean
       sdk_tag:
         description: Dependency SDK release tag
