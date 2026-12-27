@@ -175,7 +175,7 @@ jobs:
           set -uo pipefail
           mkdir -p artifacts
           set +e
-          bash packaging/windows/build_profile.sh "$PROFILE" "$PWD/sdk" "$PWD/artifacts" \
+          bash -x packaging/windows/build_profile.sh "$PROFILE" "$PWD/sdk" "$PWD/artifacts" \
             2>&1 | tee "artifacts/build-$PROFILE.log"
           status=${PIPESTATUS[0]}
           set -e
